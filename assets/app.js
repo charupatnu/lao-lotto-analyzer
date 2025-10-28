@@ -1,0 +1,1 @@
+document.getElementById('prediction').innerHTML += '<p>ตัวอย่างเลข 4 ตัว: 1234</p>';
